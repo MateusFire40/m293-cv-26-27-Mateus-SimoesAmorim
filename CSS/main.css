@@ -8,8 +8,8 @@ body {
     font-family: system-ui, sans-serif;
     font-size: 1.125rem;
     line-height: 1.5;
-    color: darkslategray;
-    background-color: whitesmoke;
+    color: #000000;
+    background-color: #ffffff;
 }
 
 img {
@@ -19,9 +19,9 @@ img {
 }
 
 a {
-    color: steelblue;
+    color: #ff0000;
 }
 
 a:hover {
-    color: midnightblue;
+    color: #ff0000;
 }
