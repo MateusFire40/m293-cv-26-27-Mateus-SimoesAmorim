@@ -1,15 +1,52 @@
+/* momo-trust-sans-regular - latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Momo Trust Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/momo-trust-sans-v4-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
 *,
 *::before,
 *::after {
     box-sizing: border-box;
 }
 
+:root {
+    --couleur-pricipale: #550000;
+    --couleur-secondaire: rgb(50, 0, 0);
+    --couleur-fond: rgb(255, 100, 100);
+}
+
+header {
+    background-color: var(--couleur-fond);
+}
+
+h1, h2 {
+    font-weight: bolder;
+}
+
+h1 {
+    font-size: 4rem;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
 body {
-    font-family: system-ui, sans-serif;
+    font-family: "Momo Trust Sans", sans-serif;
     font-size: 1.125rem;
-    line-height: 1.5;
+    line-height: normal;
     color: #000000;
-    background-color: #ffffff;
+    background-color: rgb(255,255,255);
+}
+
+footer {
+    background-color: var(--couleur-fond);
+    font-style: italic;
 }
 
 img {
@@ -18,10 +55,23 @@ img {
     height: auto;
 }
 
+.profil {
+    text-align: center;
+}
+
+nav a {
+    font-style: italic;
+}
+
+.photo {
+    max-width: 200px;
+}
+
 a {
-    color: #ff0000;
+    color: var(--couleur-pricipale);
+    text-decoration: none;
 }
 
 a:hover {
-    color: #ff0000;
+    color: var(--couleur-secondaire);
 }
